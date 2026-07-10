@@ -1,50 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
-  <title id="title">Florian Kitterer profile card</title>
-  <desc id="desc">A dark terminal-style card with an FK agent mesh and Florian's work, focus, technology stack, and profile links.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-labelledby="title desc">
+  <title id="title">Florian Kitterer neofetch profile</title>
+  <desc id="desc">ASCII portrait of Florian beside terminal-style details about his role, AI focus, Azure stack, contacts, and GitHub insights.</desc>
+  <style>
+    text { font-family: Consolas, "Courier New", monospace; white-space: pre; }
+    .key { fill: #58a6ff; }
+    .value { fill: #a5d6ff; }
+    .dots { fill: #484f58; }
+    .accent { fill: #3fb950; }
+  </style>
+  <rect width="1120" height="560" rx="16" fill="#161b22"/>
 
-  <rect width="1200" height="500" rx="20" fill="#0b111b"/>
-  <rect x="1" y="1" width="1198" height="498" rx="19" fill="none" stroke="#253247" stroke-width="2"/>
-  <path d="M0 54H1200" stroke="#253247"/>
-  <circle cx="27" cy="27" r="6" fill="#ff6b6b"/>
-  <circle cx="49" cy="27" r="6" fill="#ffd166"/>
-  <circle cx="71" cy="27" r="6" fill="#45d483"/>
-  <text x="600" y="33" text-anchor="middle" fill="#7e8da4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">florian@azure: ~/profile</text>
+  <text x="16" y="28" fill="#c9d1d9" font-size="14">
+    <tspan x="16" y="28"></tspan>
+    <tspan x="16" y="48"></tspan>
+    <tspan x="16" y="68">                    ..;.</tspan>
+    <tspan x="16" y="88">                     . : .</tspan>
+    <tspan x="16" y="108">                 , .;X2HHhi</tspan>
+    <tspan x="16" y="128">                A53MHS##HHMG</tspan>
+    <tspan x="16" y="148">               iX3hMGGSSSHMh,</tspan>
+    <tspan x="16" y="168">          .... rAhMHGSGSSGHM;</tspan>
+    <tspan x="16" y="188">          ... Ai:i,,sX2r:;ss;.</tspan>
+    <tspan x="16" y="208">        ......s; ir;:hH5XirX22 ..</tspan>
+    <tspan x="16" y="228">         .....223hM3sHH2#HHAM ..</tspan>
+    <tspan x="16" y="248">        ......;i5hh; iAXMHHHM  ....</tspan>
+    <tspan x="16" y="268">        .......:rA2i:,XA5h35i....</tspan>
+    <tspan x="16" y="288">        .......,:X, X rs Xh2......</tspan>
+    <tspan x="16" y="308">        .........:ss:;rA33i........</tspan>
+    <tspan x="16" y="328">         .......; .AMAXH2iX.......</tspan>
+    <tspan x="16" y="348">         ........,, .i:, A3:......</tspan>
+    <tspan x="16" y="368">         ...    .,,,  ,,5h5A.:,:..</tspan>
+    <tspan x="16" y="388">        :....    ;::r2353hh,.,...,.:</tspan>
+    <tspan x="16" y="408">     ,........ ,   32A53M5 .,.,.,,,.. .,</tspan>
+    <tspan x="16" y="428">    ..:,. ,..... ,,     ., ...,,.,.,.,,,,</tspan>
+    <tspan x="16" y="448"> :......,. ,,..,,.,:    :,,,,,,,,,,,,,.:.,</tspan>
+    <tspan x="16" y="468">   .  ..,,,.,...,,..,.,.,,,.,,.:,,........,,</tspan>
+    <tspan x="16" y="488">    ,..,...:,:.,,,.,..,.,,:,,,,,,,,,... .,,</tspan>
+    <tspan x="16" y="508">  . . ,...,.,.,:.,.:...,,,,.,,,,,,.,,    ..,</tspan>
+    <tspan x="16" y="528">       ..,,,...,,..,,,.:.,,,,,,.,,,., . .. ,</tspan>
+  </text>
 
-  <path d="M342 78V458" stroke="#253247"/>
-  <g fill="none" stroke="#39a9ff" stroke-width="2">
-    <circle cx="171" cy="137" r="8"/>
-    <circle cx="102" cy="205" r="8"/>
-    <circle cx="240" cy="205" r="8"/>
-    <circle cx="86" cy="333" r="8"/>
-    <circle cx="171" cy="375" r="8"/>
-    <circle cx="256" cy="333" r="8"/>
-    <path d="M165 143L108 199M177 143L234 199M108 211L155 278M234 211L187 278M155 312L92 327M187 312L250 327M92 338L164 371M250 338L178 371"/>
-  </g>
-  <rect x="133" y="263" width="76" height="64" rx="8" fill="#101c2b" stroke="#71c7ff" stroke-width="2"/>
-  <text x="171" y="305" text-anchor="middle" fill="#e8f3ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="29" font-weight="700">FK</text>
-  <text x="171" y="417" text-anchor="middle" fill="#6f8098" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="2">AGENT MESH</text>
+  <text x="390" y="30" fill="#c9d1d9" font-size="15">
+    <tspan x="390" y="30">florian@kitterer</tspan><tspan class="dots"> -----------------------------------------------</tspan>
+    <tspan x="390" y="54">. </tspan><tspan class="key">Role</tspan>:<tspan class="dots"> ..................... </tspan><tspan class="value">Practice Lead, AI Apps &amp; Agents</tspan>
+    <tspan x="390" y="78">. </tspan><tspan class="key">Host</tspan>:<tspan class="dots"> ..................... </tspan><tspan class="value">Microsoft | Stuttgart, Germany</tspan>
+    <tspan x="390" y="102">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">9+ years in data, BI &amp; cloud</tspan>
+    <tspan x="390" y="126">. </tspan><tspan class="key">Mission</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">GenAI concepts -&gt; production platforms</tspan>
+    <tspan x="390" y="150">.</tspan>
+    <tspan x="390" y="174">. </tspan><tspan class="key">Focus</tspan>.<tspan class="key">Agentic</tspan>:<tspan class="dots"> ...... </tspan><tspan class="value">Enterprise agents / orchestration</tspan>
+    <tspan x="390" y="198">. </tspan><tspan class="key">Focus</tspan>.<tspan class="key">Trust</tspan>:<tspan class="dots"> ........ </tspan><tspan class="value">LLMOps / Responsible AI / governance</tspan>
+    <tspan x="390" y="222">. </tspan><tspan class="key">Platform</tspan>.<tspan class="key">AI</tspan>:<tspan class="dots"> ....... </tspan><tspan class="value">Azure AI / OpenAI / AI Foundry</tspan>
+    <tspan x="390" y="246">. </tspan><tspan class="key">Platform</tspan>.<tspan class="key">Data</tspan>:<tspan class="dots"> ..... </tspan><tspan class="value">Azure ML / Databricks / Python</tspan>
+    <tspan x="390" y="270">. </tspan><tspan class="key">Builds</tspan>:<tspan class="dots"> .............. </tspan><tspan class="value">Secure, observable agentic systems</tspan>
 
-  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
-    <text x="390" y="105" fill="#39a9ff" font-size="15">$ whoami</text>
-    <text x="390" y="145" fill="#f3f7fc" font-size="30" font-weight="700">Florian Kitterer</text>
-    <text x="390" y="174" fill="#a9b8ca" font-size="17">Practice Lead, AI Apps &amp; Agents @ Microsoft</text>
-    <text x="390" y="201" fill="#6f8098" font-size="15">Stuttgart, Germany</text>
+    <tspan x="390" y="318">- Connect </tspan><tspan class="dots">-----------------------------------------------------</tspan>
+    <tspan x="390" y="342">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="dots"> .............. </tspan><tspan class="value">github.com/FlorKi610</tspan>
+    <tspan x="390" y="366">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="dots"> ............ </tspan><tspan class="value">linkedin.com/in/florian-kitterer/</tspan>
 
-    <text x="390" y="250" fill="#71c7ff" font-size="13" font-weight="700">FOCUS</text>
-    <text x="500" y="250" fill="#d5deea" font-size="15">enterprise GenAI / agentic AI / LLMOps / Responsible AI</text>
-
-    <text x="390" y="292" fill="#71c7ff" font-size="13" font-weight="700">BUILDS</text>
-    <text x="500" y="292" fill="#d5deea" font-size="15">concepts -&gt; production-ready AI platforms</text>
-    <text x="500" y="316" fill="#d5deea" font-size="15">and agentic systems on Azure</text>
-
-    <text x="390" y="358" fill="#71c7ff" font-size="13" font-weight="700">PLATFORM</text>
-    <text x="500" y="358" fill="#d5deea" font-size="15">Azure AI / Azure OpenAI / Azure AI Foundry / Azure ML / Databricks</text>
-
-    <text x="390" y="400" fill="#71c7ff" font-size="13" font-weight="700">STACK</text>
-    <text x="500" y="400" fill="#d5deea" font-size="15">Python / data science / BI / cloud architecture</text>
-
-    <text x="390" y="442" fill="#71c7ff" font-size="13" font-weight="700">CONNECT</text>
-    <text x="500" y="442" fill="#d5deea" font-size="15">github.com/FlorKi610</text>
-    <text x="760" y="442" fill="#d5deea" font-size="15">linkedin.com/in/florian-kitterer/</text>
-  </g>
+    <tspan x="390" y="414">- GitHub Insights </tspan><tspan class="dots">---------------------------------------------</tspan>
+    <tspan x="390" y="438">. </tspan><tspan class="key">Public repos</tspan>:<tspan class="dots"> ......... </tspan><tspan class="value">35</tspan><tspan> | </tspan><tspan class="key">Followers</tspan>:<tspan class="dots"> ... </tspan><tspan class="value">9</tspan>
+    <tspan x="390" y="462">. </tspan><tspan class="key">Account</tspan>:<tspan class="dots"> .............. </tspan><tspan class="value">Building on GitHub since 2020</tspan>
+    <tspan x="390" y="486">. </tspan><tspan class="key">Code</tspan>:<tspan class="dots"> .................... </tspan><tspan class="value">Python / HTML</tspan>
+    <tspan x="390" y="526" class="accent">  ● ● ● ●</tspan><tspan class="dots">  enterprise AI, shipped responsibly</tspan>
+  </text>
 </svg>
